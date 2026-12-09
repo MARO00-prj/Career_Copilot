@@ -1,0 +1,35 @@
+flowchart TB
+  subgraph Client[User device]
+    BR[Web browser]
+  end
+  subgraph AWS[AWS account - region us-east-1]
+    AMP[Amplify Hosting<br/>static React build + CDN]
+    COG[Cognito User Pool]
+    API[API Gateway HTTP API]
+    subgraph LAM[AWS Lambda - Python]
+      L1[upload-cv] 
+      L2[analyze]
+      L3[results]
+      L4[delete-user-data]
+      L5[genai]
+      L6[drift-check weekly]
+    end
+    subgraph SM[SageMaker Serverless Inference]
+      E1[career-copilot-cv-parser]
+      E2[career-copilot-salary]
+    end
+    S3[(S3: CVs + model artifacts)]
+    DDB[(DynamoDB UserResults)]
+    BED[Bedrock Nova Lite + KB + Guardrails]
+    CW[CloudWatch + SNS alarms]
+  end
+  BR --> AMP
+  BR --> COG
+  BR --> API --> LAM
+  L1 --> S3
+  L2 --> SM
+  L2 --> DDB
+  L5 --> BED
+  L6 --> DDB
+  LAM -.metrics.-> CW
+  SM -.metrics.-> CW

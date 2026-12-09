@@ -1,0 +1,9 @@
+{
+  "name": "career-copilot",
+  "deploy": {
+    "install": "echo no-install",
+    "build": "echo prebuilt",
+    "output_directory": "dist"
+  },
+  "spa_fallback": "/index.html"
+}

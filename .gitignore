@@ -1,0 +1,16 @@
+# secrets / local config
+.env
+.env.local
+.env.*.local
+*.pem
+credentials*
+# build + deps
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# OS
+.DS_Store
+desktop.ini
+Thumbs.db

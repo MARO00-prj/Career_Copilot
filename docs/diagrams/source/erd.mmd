@@ -1,0 +1,24 @@
+erDiagram
+  COGNITO_USER ||--o{ ANALYSIS : "owns"
+  COGNITO_USER ||--o{ CV_FILE : "uploads"
+  COGNITO_USER {
+    string sub PK "Cognito user id"
+    string email
+    string name
+  }
+  ANALYSIS {
+    string user_id PK "partition key = Cognito sub"
+    string analysis_id PK "sort key, UUID (GSI analysis_id-index)"
+    string timestamp "ISO 8601 UTC"
+    map job "title, jd_skills"
+    map cv "skills, languages, years, level, title (no raw text)"
+    map match "score, label, matched_skills, skill_gaps"
+    map salary "salary_min, salary_typical, salary_max, inputs_used"
+    map salary_current_profile
+    map copilot_input "job_title, cv_summary, skills"
+  }
+  CV_FILE {
+    string key PK "cvs/{sub}/{uuid}.ext"
+    string bucket "private, SSE encrypted"
+    string content_type
+  }

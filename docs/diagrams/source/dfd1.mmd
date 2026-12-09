@@ -1,0 +1,25 @@
+flowchart TB
+  JS[Job seeker]
+  P1((1.0<br/>Upload &<br/>extract CV))
+  P2((2.0<br/>Parse CV))
+  P3((3.0<br/>Match CV<br/>vs JD))
+  P4((4.0<br/>Predict<br/>salary))
+  P5((5.0<br/>Build &<br/>save report))
+  P6((6.0<br/>Generate<br/>copilot text))
+  D1[(D1 S3 CVs)]
+  D2[(D2 DynamoDB<br/>UserResults)]
+  D3[(D3 Knowledge Base)]
+  JS -- CV file --> P1
+  P1 -- file --> D1
+  P1 -- cv_text --> JS
+  JS -- cv_text + JD + job context --> P2
+  P2 -- skills, years, level, title --> P3
+  P2 -- features --> P4
+  P3 -- score, matched, gaps --> P5
+  P4 -- min / typical / max --> P5
+  P5 -- report --> D2
+  P5 -- report --> JS
+  D2 -- history --> JS
+  JS -- copilot request --> P6
+  D3 -- guidance chunks --> P6
+  P6 -- letter / questions / plan --> JS

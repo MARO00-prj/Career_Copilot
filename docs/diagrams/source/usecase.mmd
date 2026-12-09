@@ -1,0 +1,21 @@
+flowchart LR
+  JS([Job seeker]):::actor
+  AD([Admin / Team]):::actor
+  subgraph CC[Career Copilot]
+    UC1((Sign up / Sign in))
+    UC2((Upload CV))
+    UC3((Enter job details + JD))
+    UC4((View career report))
+    UC5((Generate cover letter))
+    UC6((Practice interview questions))
+    UC7((Follow skill plan))
+    UC8((View / delete history))
+    UC9((Change settings / password))
+    UC10((Delete account + data))
+    UC11((Monitor system + drift))
+  end
+  JS --- UC1 & UC2 & UC3 & UC4 & UC5 & UC6 & UC7 & UC8 & UC9 & UC10
+  AD --- UC11
+  UC4 -. includes .-> UC2
+  UC4 -. includes .-> UC3
+  classDef actor fill:#EEF2FF,stroke:#4F46E5,color:#0F172A

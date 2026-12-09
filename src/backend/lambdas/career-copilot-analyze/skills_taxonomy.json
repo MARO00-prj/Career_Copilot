@@ -1,0 +1,594 @@
+{
+  "core_salary_skills": {
+    "aws": [
+      "aws",
+      "amazon web services",
+      "s3",
+      "ec2",
+      "sagemaker",
+      "lambda",
+      "bedrock"
+    ],
+    "airflow": [
+      "airflow",
+      "apache airflow"
+    ],
+    "ci_cd": [
+      "ci/cd",
+      "ci_cd",
+      "cicd",
+      "github actions",
+      "jenkins",
+      "gitlab ci"
+    ],
+    "data_visualization": [
+      "data visualization",
+      "data viz",
+      "matplotlib",
+      "seaborn",
+      "plotly"
+    ],
+    "deep_learning": [
+      "deep learning",
+      "neural networks",
+      "cnn",
+      "rnn",
+      "transformers"
+    ],
+    "django": [
+      "django",
+      "django rest framework",
+      "drf"
+    ],
+    "docker": [
+      "docker",
+      "containers",
+      "containerization",
+      "dockerfile"
+    ],
+    "excel": [
+      "excel",
+      "ms excel",
+      "microsoft excel",
+      "spreadsheets"
+    ],
+    "fastapi": [
+      "fastapi",
+      "fast api"
+    ],
+    "generative_ai": [
+      "generative ai",
+      "genai",
+      "gen ai",
+      "rag",
+      "langchain",
+      "diffusion"
+    ],
+    "git": [
+      "git",
+      "github",
+      "gitlab",
+      "version control"
+    ],
+    "kubernetes": [
+      "kubernetes",
+      "k8s"
+    ],
+    "llms": [
+      "llm",
+      "llms",
+      "large language models",
+      "large language model",
+      "openai",
+      "gpt",
+      "claude"
+    ],
+    "linux": [
+      "linux",
+      "ubuntu",
+      "bash",
+      "shell scripting",
+      "unix"
+    ],
+    "mlops": [
+      "mlops",
+      "ml ops",
+      "model deployment",
+      "model monitoring"
+    ],
+    "mlflow": [
+      "mlflow",
+      "ml flow"
+    ],
+    "machine_learning": [
+      "machine learning",
+      "ml",
+      "supervised learning",
+      "xgboost",
+      "lightgbm"
+    ],
+    "mongodb": [
+      "mongodb",
+      "mongo",
+      "nosql"
+    ],
+    "nlp": [
+      "nlp",
+      "natural language processing",
+      "spacy",
+      "nltk",
+      "hugging face",
+      "huggingface"
+    ],
+    "numpy": [
+      "numpy"
+    ],
+    "pandas": [
+      "pandas"
+    ],
+    "postgresql": [
+      "postgresql",
+      "postgres",
+      "psql"
+    ],
+    "power_bi": [
+      "power bi",
+      "powerbi",
+      "microsoft power bi",
+      "dax"
+    ],
+    "pytorch": [
+      "pytorch",
+      "torch"
+    ],
+    "python": [
+      "python",
+      "python3"
+    ],
+    "rest_api": [
+      "rest api",
+      "restful",
+      "rest apis",
+      "api development",
+      "apis"
+    ],
+    "sql": [
+      "sql",
+      "mysql",
+      "sqlite",
+      "sql server",
+      "t-sql",
+      "pl/sql"
+    ],
+    "scikit-learn": [
+      "scikit-learn",
+      "scikit learn",
+      "sklearn"
+    ],
+    "spark": [
+      "spark",
+      "pyspark",
+      "apache spark"
+    ],
+    "statistics": [
+      "statistics",
+      "statistical analysis",
+      "probability",
+      "hypothesis testing",
+      "a/b testing"
+    ],
+    "tableau": [
+      "tableau"
+    ],
+    "tensorflow": [
+      "tensorflow",
+      "tf",
+      "keras"
+    ],
+    "dbt": [
+      "dbt",
+      "data build tool"
+    ]
+  },
+  "extended_tech_skills": {
+    "react": [
+      "react",
+      "reactjs",
+      "react.js"
+    ],
+    "javascript": [
+      "javascript",
+      "js",
+      "ecmascript"
+    ],
+    "typescript": [
+      "typescript",
+      "ts"
+    ],
+    "node_js": [
+      "node.js",
+      "nodejs",
+      "express.js"
+    ],
+    "html_css": [
+      "html",
+      "html5",
+      "css",
+      "css3",
+      "tailwind",
+      "tailwind css"
+    ],
+    "java": [
+      "java",
+      "spring boot",
+      "spring"
+    ],
+    "csharp_dotnet": [
+      "c#",
+      ".net",
+      "asp.net",
+      "dotnet",
+      "entity framework"
+    ],
+    "cpp": [
+      "c++",
+      "cpp"
+    ],
+    "r": [
+      "r programming",
+      "rstudio"
+    ],
+    "gcp": [
+      "gcp",
+      "google cloud",
+      "google cloud platform",
+      "bigquery"
+    ],
+    "azure": [
+      "azure",
+      "microsoft azure",
+      "azure ml"
+    ],
+    "terraform": [
+      "terraform",
+      "infrastructure as code",
+      "iac"
+    ],
+    "computer_vision": [
+      "computer vision",
+      "opencv",
+      "yolo",
+      "image processing"
+    ],
+    "redis": [
+      "redis"
+    ],
+    "kafka": [
+      "kafka",
+      "apache kafka"
+    ],
+    "snowflake": [
+      "snowflake"
+    ],
+    "hadoop": [
+      "hadoop",
+      "hive"
+    ],
+    "scala": [
+      "scala"
+    ],
+    "go": [
+      "golang"
+    ],
+    "flask": [
+      "flask"
+    ],
+    "graphql": [
+      "graphql"
+    ],
+    "dynamodb": [
+      "dynamodb",
+      "amazon dynamodb"
+    ]
+  },
+  "all_skills": {
+    "aws": [
+      "aws",
+      "amazon web services",
+      "s3",
+      "ec2",
+      "sagemaker",
+      "lambda",
+      "bedrock"
+    ],
+    "airflow": [
+      "airflow",
+      "apache airflow"
+    ],
+    "ci_cd": [
+      "ci/cd",
+      "ci_cd",
+      "cicd",
+      "github actions",
+      "jenkins",
+      "gitlab ci"
+    ],
+    "data_visualization": [
+      "data visualization",
+      "data viz",
+      "matplotlib",
+      "seaborn",
+      "plotly"
+    ],
+    "deep_learning": [
+      "deep learning",
+      "neural networks",
+      "cnn",
+      "rnn",
+      "transformers"
+    ],
+    "django": [
+      "django",
+      "django rest framework",
+      "drf"
+    ],
+    "docker": [
+      "docker",
+      "containers",
+      "containerization",
+      "dockerfile"
+    ],
+    "excel": [
+      "excel",
+      "ms excel",
+      "microsoft excel",
+      "spreadsheets"
+    ],
+    "fastapi": [
+      "fastapi",
+      "fast api"
+    ],
+    "generative_ai": [
+      "generative ai",
+      "genai",
+      "gen ai",
+      "rag",
+      "langchain",
+      "diffusion"
+    ],
+    "git": [
+      "git",
+      "github",
+      "gitlab",
+      "version control"
+    ],
+    "kubernetes": [
+      "kubernetes",
+      "k8s"
+    ],
+    "llms": [
+      "llm",
+      "llms",
+      "large language models",
+      "large language model",
+      "openai",
+      "gpt",
+      "claude"
+    ],
+    "linux": [
+      "linux",
+      "ubuntu",
+      "bash",
+      "shell scripting",
+      "unix"
+    ],
+    "mlops": [
+      "mlops",
+      "ml ops",
+      "model deployment",
+      "model monitoring"
+    ],
+    "mlflow": [
+      "mlflow",
+      "ml flow"
+    ],
+    "machine_learning": [
+      "machine learning",
+      "ml",
+      "supervised learning",
+      "xgboost",
+      "lightgbm"
+    ],
+    "mongodb": [
+      "mongodb",
+      "mongo",
+      "nosql"
+    ],
+    "nlp": [
+      "nlp",
+      "natural language processing",
+      "spacy",
+      "nltk",
+      "hugging face",
+      "huggingface"
+    ],
+    "numpy": [
+      "numpy"
+    ],
+    "pandas": [
+      "pandas"
+    ],
+    "postgresql": [
+      "postgresql",
+      "postgres",
+      "psql"
+    ],
+    "power_bi": [
+      "power bi",
+      "powerbi",
+      "microsoft power bi",
+      "dax"
+    ],
+    "pytorch": [
+      "pytorch",
+      "torch"
+    ],
+    "python": [
+      "python",
+      "python3"
+    ],
+    "rest_api": [
+      "rest api",
+      "restful",
+      "rest apis",
+      "api development",
+      "apis"
+    ],
+    "sql": [
+      "sql",
+      "mysql",
+      "sqlite",
+      "sql server",
+      "t-sql",
+      "pl/sql"
+    ],
+    "scikit-learn": [
+      "scikit-learn",
+      "scikit learn",
+      "sklearn"
+    ],
+    "spark": [
+      "spark",
+      "pyspark",
+      "apache spark"
+    ],
+    "statistics": [
+      "statistics",
+      "statistical analysis",
+      "probability",
+      "hypothesis testing",
+      "a/b testing"
+    ],
+    "tableau": [
+      "tableau"
+    ],
+    "tensorflow": [
+      "tensorflow",
+      "tf",
+      "keras"
+    ],
+    "dbt": [
+      "dbt",
+      "data build tool"
+    ],
+    "react": [
+      "react",
+      "reactjs",
+      "react.js"
+    ],
+    "javascript": [
+      "javascript",
+      "js",
+      "ecmascript"
+    ],
+    "typescript": [
+      "typescript",
+      "ts"
+    ],
+    "node_js": [
+      "node.js",
+      "nodejs",
+      "express.js"
+    ],
+    "html_css": [
+      "html",
+      "html5",
+      "css",
+      "css3",
+      "tailwind",
+      "tailwind css"
+    ],
+    "java": [
+      "java",
+      "spring boot",
+      "spring"
+    ],
+    "csharp_dotnet": [
+      "c#",
+      ".net",
+      "asp.net",
+      "dotnet",
+      "entity framework"
+    ],
+    "cpp": [
+      "c++",
+      "cpp"
+    ],
+    "r": [
+      "r programming",
+      "rstudio"
+    ],
+    "gcp": [
+      "gcp",
+      "google cloud",
+      "google cloud platform",
+      "bigquery"
+    ],
+    "azure": [
+      "azure",
+      "microsoft azure",
+      "azure ml"
+    ],
+    "terraform": [
+      "terraform",
+      "infrastructure as code",
+      "iac"
+    ],
+    "computer_vision": [
+      "computer vision",
+      "opencv",
+      "yolo",
+      "image processing"
+    ],
+    "redis": [
+      "redis"
+    ],
+    "kafka": [
+      "kafka",
+      "apache kafka"
+    ],
+    "snowflake": [
+      "snowflake"
+    ],
+    "hadoop": [
+      "hadoop",
+      "hive"
+    ],
+    "scala": [
+      "scala"
+    ],
+    "go": [
+      "golang"
+    ],
+    "flask": [
+      "flask"
+    ],
+    "graphql": [
+      "graphql"
+    ],
+    "dynamodb": [
+      "dynamodb",
+      "amazon dynamodb"
+    ]
+  },
+  "canonical_job_titles": [
+    "Data Analyst",
+    "Business Intelligence Analyst",
+    "Data Scientist",
+    "Machine Learning Engineer",
+    "AI Engineer",
+    "Data Engineer",
+    "Python Backend Developer",
+    "MLOps Engineer"
+  ]
+}

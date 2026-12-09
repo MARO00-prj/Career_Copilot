@@ -1,0 +1,55 @@
+classDiagram
+  class CognitoAuth {
+    +cognitoSignIn(email, password)
+    +cognitoSignUp(email, password, name)
+    +cognitoConfirmSignUp(email, code)
+    +getValidIdToken()
+    +cognitoChangePassword(prev, next)
+    +cognitoDeleteUser()
+  }
+  class ApiClient {
+    +request(path, options)
+  }
+  class AnalysisApi {
+    +uploadCv(file)
+    +analyzeFit(cvText, jd, context)
+    +listAnalysisHistory()
+    +getAnalysisResult(id)
+    +generateCoverLetter(analysis, tone)
+    +generateInterviewQuestions(analysis)
+    +generateSkillPlan(analysis)
+    +deleteAnalysis(id)
+    +deleteAllUserData()
+  }
+  class AnalysisNormalizer {
+    +normalizeAnalysis(raw)
+  }
+  class MatchEngine {
+    -taxonomy
+    +extract_skills(text)
+    +score(cv_skills, jd_text)
+  }
+  class AnalyzeLambda {
+    +lambda_handler(event)
+    -invoke(endpoint, payload)
+    -cv_summary(cv)
+  }
+  class CopilotLambda {
+    +lambda_handler(event)
+    -build_prompt(kind, data)
+    -retrieve_context(kind, data)
+    -call_bedrock(user_data, instructions)
+    -parse_json(text, kind)
+  }
+  class SalaryModel {
+    +predict(title, level, years, languages, location, work_setting, company_size)
+  }
+  class CvParser {
+    +parse(cv_text)
+  }
+  AnalysisApi --> ApiClient
+  ApiClient --> CognitoAuth
+  AnalysisApi --> AnalysisNormalizer
+  AnalyzeLambda --> MatchEngine
+  AnalyzeLambda ..> CvParser : SageMaker
+  AnalyzeLambda ..> SalaryModel : SageMaker

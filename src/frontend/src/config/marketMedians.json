@@ -1,0 +1,150 @@
+{
+ "_all": {
+  "0\u20131 yrs": 15000,
+  "1\u20133 yrs": 25500,
+  "3\u20135 yrs": 43000,
+  "5\u20138 yrs": 62000,
+  "8+ yrs": 77000
+ },
+ "AI & Automation Engineer": {
+  "0\u20131 yrs": 22000,
+  "1\u20133 yrs": 30000,
+  "3\u20135 yrs": null,
+  "5\u20138 yrs": null,
+  "8+ yrs": null
+ },
+ "Backend Engineer": {
+  "0\u20131 yrs": 15000,
+  "1\u20133 yrs": 28500,
+  "3\u20135 yrs": 45000,
+  "5\u20138 yrs": 69000,
+  "8+ yrs": 70500
+ },
+ "Data Analytics": {
+  "0\u20131 yrs": 12000,
+  "1\u20133 yrs": 25000,
+  "3\u20135 yrs": 35500,
+  "5\u20138 yrs": null,
+  "8+ yrs": null
+ },
+ "Data Engineer": {
+  "0\u20131 yrs": 17500,
+  "1\u20133 yrs": 28000,
+  "3\u20135 yrs": 36000,
+  "5\u20138 yrs": 50000,
+  "8+ yrs": 70500
+ },
+ "Data Scientist": {
+  "0\u20131 yrs": 19000,
+  "1\u20133 yrs": 25500,
+  "3\u20135 yrs": null,
+  "5\u20138 yrs": null,
+  "8+ yrs": null
+ },
+ "DevOps / SRE / Platform": {
+  "0\u20131 yrs": 20000,
+  "1\u20133 yrs": 30000,
+  "3\u20135 yrs": 69000,
+  "5\u20138 yrs": 59000,
+  "8+ yrs": null
+ },
+ "Embedded Systems Engineer": {
+  "0\u20131 yrs": 42500,
+  "1\u20133 yrs": 49000,
+  "3\u20135 yrs": 68000,
+  "5\u20138 yrs": null,
+  "8+ yrs": null
+ },
+ "Engineering Manager": {
+  "0\u20131 yrs": null,
+  "1\u20133 yrs": null,
+  "3\u20135 yrs": null,
+  "5\u20138 yrs": 107500,
+  "8+ yrs": 106000
+ },
+ "Frontend Engineer": {
+  "0\u20131 yrs": 10500,
+  "1\u20133 yrs": 20500,
+  "3\u20135 yrs": 43000,
+  "5\u20138 yrs": 89500,
+  "8+ yrs": null
+ },
+ "Full-stack Engineer": {
+  "0\u20131 yrs": 15000,
+  "1\u20133 yrs": 24000,
+  "3\u20135 yrs": 38000,
+  "5\u20138 yrs": 54000,
+  "8+ yrs": 60500
+ },
+ "Mobile Development Engineer": {
+  "0\u20131 yrs": 13000,
+  "1\u20133 yrs": 24000,
+  "3\u20135 yrs": 38000,
+  "5\u20138 yrs": 60000,
+  "8+ yrs": null
+ },
+ "Other": {
+  "0\u20131 yrs": 14000,
+  "1\u20133 yrs": 24500,
+  "3\u20135 yrs": 45000,
+  "5\u20138 yrs": 28000,
+  "8+ yrs": 100000
+ },
+ "Product Manager": {
+  "0\u20131 yrs": null,
+  "1\u20133 yrs": 24000,
+  "3\u20135 yrs": 53000,
+  "5\u20138 yrs": 80000,
+  "8+ yrs": 71000
+ },
+ "Product Owner": {
+  "0\u20131 yrs": 15000,
+  "1\u20133 yrs": 24500,
+  "3\u20135 yrs": 37500,
+  "5\u20138 yrs": 43500,
+  "8+ yrs": null
+ },
+ "QA / SDET Engineer": {
+  "0\u20131 yrs": 15000,
+  "1\u20133 yrs": 24000,
+  "3\u20135 yrs": 40000,
+  "5\u20138 yrs": 64000,
+  "8+ yrs": null
+ },
+ "R&D Engineer (Computer Vision, NLP, etc.)": {
+  "0\u20131 yrs": 15000,
+  "1\u20133 yrs": 30000,
+  "3\u20135 yrs": 66000,
+  "5\u20138 yrs": null,
+  "8+ yrs": null
+ },
+ "Security/Network Engineer": {
+  "0\u20131 yrs": 12500,
+  "1\u20133 yrs": 21000,
+  "3\u20135 yrs": 50000,
+  "5\u20138 yrs": null,
+  "8+ yrs": 146500
+ },
+ "Systems Architect": {
+  "0\u20131 yrs": null,
+  "1\u20133 yrs": null,
+  "3\u20135 yrs": null,
+  "5\u20138 yrs": null,
+  "8+ yrs": 77000
+ },
+ "Technical Support": {
+  "0\u20131 yrs": 13000,
+  "1\u20133 yrs": 18500,
+  "3\u20135 yrs": 23000,
+  "5\u20138 yrs": 39000,
+  "8+ yrs": null
+ },
+ "UI/UX Designer/Engineer": {
+  "0\u20131 yrs": 9500,
+  "1\u20133 yrs": 20000,
+  "3\u20135 yrs": 28000,
+  "5\u20138 yrs": 49500,
+  "8+ yrs": null
+ },
+ "_n": 2107
+}

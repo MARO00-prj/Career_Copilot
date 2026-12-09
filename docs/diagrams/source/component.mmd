@@ -1,0 +1,29 @@
+flowchart LR
+  subgraph FE[Frontend - React]
+    Pages[Pages: Landing, Analyze, Results,<br/>Copilot, History, Profile, Settings]
+    Services[Services: cognitoAuth, apiClient,<br/>analysisApi, normalizer]
+    Pages --> Services
+  end
+  subgraph BE[Backend - Lambda]
+    Up[Upload + text extraction]
+    An[Analysis orchestrator + match engine]
+    Res[Results + history]
+    Del[Data deletion]
+    Gen[GenAI copilot]
+  end
+  subgraph ML[ML - SageMaker]
+    Parser[CV Parser model]
+    Sal[Salary model]
+  end
+  subgraph Data[Data]
+    S3[(S3)]
+    DDB[(DynamoDB)]
+    KB[(Knowledge Base)]
+  end
+  Services --> Up & An & Res & Del & Gen
+  Up --> S3
+  An --> Parser & Sal
+  An --> DDB
+  Res --> DDB
+  Del --> DDB & S3
+  Gen --> KB

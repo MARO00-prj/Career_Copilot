@@ -1,0 +1,20 @@
+flowchart TD
+  S([Start]) --> A{Has account?}
+  A -- No --> R[Sign up] --> V[Enter email code] --> L
+  A -- Yes --> L[Sign in]
+  L --> N[New analysis]
+  N --> UP[Upload CV]
+  UP --> OK{Text extracted?}
+  OK -- No --> E[Show error, try another file] --> UP
+  OK -- Yes --> J[Enter job title, level, city, work setting, company size, JD]
+  J --> AN[Run analysis]
+  AN --> RP[View report: match, salary, skills, market]
+  RP --> Q{Next action}
+  Q -- Cover letter --> CL[Generate + edit + download]
+  Q -- Interview --> IQ[Practice questions]
+  Q -- Skill plan --> SP[Track weekly plan]
+  Q -- Done --> H[Saved in history]
+  CL --> H
+  IQ --> H
+  SP --> H
+  H --> E2([End])

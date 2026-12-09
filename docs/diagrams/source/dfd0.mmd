@@ -1,0 +1,10 @@
+flowchart LR
+  JS[Job seeker]
+  P0((0<br/>Career Copilot<br/>system))
+  EG[EgyTech 2024<br/>salary survey]
+  BR[Amazon Bedrock]
+  JS -- CV file, job details, JD --> P0
+  P0 -- career report, cover letter,<br/>interview Qs, skill plan --> JS
+  EG -- training data --> P0
+  P0 -- prompts --> BR
+  BR -- generated text --> P0

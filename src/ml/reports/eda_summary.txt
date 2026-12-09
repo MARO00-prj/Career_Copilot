@@ -1,0 +1,87 @@
+============================================================
+CAREER COPILOT - STEP 2 EDA SUMMARY
+============================================================
+Total rows: 24201 | Egypt: 120 | Kaggle (scaled): 24081
+Egypt train/test: 96 / 24
+Missing values in any column: 0
+
+[1] Median salary (EGP/month) - Egypt vs Kaggle scaled
+source                                          egypt_primary  kaggle_scaled  kaggle_vs_egypt_%
+job_title                     experience_level                                                 
+AI Engineer                   Junior                  33000.0        32000.0               -3.0
+                              Mid                     69000.0        68250.0               -1.1
+                              Senior                 120000.0       122000.0                1.7
+Business Intelligence Analyst Junior                  19500.0            NaN                NaN
+                              Mid                     36000.0            NaN                NaN
+                              Senior                  63000.0            NaN                NaN
+Data Analyst                  Junior                  16000.0        15500.0               -3.1
+                              Mid                     31000.0        30000.0               -3.2
+                              Senior                  54000.0        55000.0                1.9
+Data Engineer                 Junior                  24500.0        23750.0               -3.1
+                              Mid                     48000.0        49000.0                2.1
+                              Senior                  87000.0        88500.0                1.7
+Data Scientist                Junior                  24500.0        24000.0               -2.0
+                              Mid                     48000.0        46500.0               -3.1
+                              Senior                  84000.0        81500.0               -3.0
+MLOps Engineer                Junior                  34000.0        33000.0               -2.9
+                              Mid                     74000.0        72000.0               -2.7
+                              Senior                 125000.0       127500.0                2.0
+Machine Learning Engineer     Junior                  29000.0        28000.0               -3.4
+                              Mid                     61000.0        59000.0               -3.3
+                              Senior                 107000.0       104000.0               -2.8
+Python Backend Developer      Junior                  21500.0            NaN                NaN
+                              Mid                     43000.0            NaN                NaN
+                              Senior                  81500.0            NaN                NaN
+
+[2] Salary spread per level (EGP/month)
+                                    min      25%       50%       75%       max
+experience_level source                                                       
+Junior           egypt_primary  15000.0  20000.0   24500.0   30250.0   37500.0
+                 kaggle_scaled  10500.0  21750.0   28000.0   34500.0   49000.0
+Mid              egypt_primary  27500.0  39750.0   48000.0   63875.0   81000.0
+                 kaggle_scaled  19000.0  44500.0   58000.0   72000.0  100000.0
+Senior           egypt_primary  48500.0  72375.0   87250.0  111875.0  137000.0
+                 kaggle_scaled  35500.0  79000.0  102500.0  133000.0  178000.0
+
+[3] Clipping in step 1 (Kaggle rows sitting exactly on a bound)
+  At minimum bound: 11.4% | At maximum bound: 14.1% | Total clipped: 25.4%
+                           at_low  at_high
+job_title                                 
+Data Analyst                 13.9     14.1
+Data Engineer                10.0     16.0
+Data Scientist               11.2     13.7
+Machine Learning Engineer    10.8     13.5
+AI Engineer                  11.8     14.3
+MLOps Engineer                9.8     14.6
+
+[4] Skills
+  Egypt: number of different skill combinations per job title (1 = every row identical):
+  AI Engineer=1, Business Intelligence Analyst=1, Data Analyst=1, Data Engineer=1, Data Scientist=1, MLOps Engineer=1, Machine Learning Engineer=1, Python Backend Developer=1
+  Kaggle: average skills per row (out of 33): 2.73
+  Kaggle: rows with ZERO of the 33 skills: 1.0%
+  Kaggle: salary difference when a skill is present (same title & level), in %:
+  statistics=-0.7%, git=-0.7%, aws=-0.6%, tensorflow=-0.5%, nlp=-0.4%, mlops=-0.3%, kubernetes=-0.2%, tableau=-0.2%, spark=-0.1%, linux=-0.1%, deep_learning=-0.1%, sql=-0.1%, data_visualization=-0.1%, python=+0.1%, docker=+0.6%, pytorch=+0.6%
+
+[5] Effect vs. the median of the same job title & level (in %)
+  Location (Egypt): Alexandria=-9.6%, Cairo=-1.0%, Giza=+0.0%, Remote=+9.9%
+  Work arrangement (Egypt):  On-site=-7.8%, Hybrid=+2.0%, Remote=+9.9%
+  Work arrangement (Kaggle): On-site=+1.9%, Hybrid=+2.6%, Remote=+2.5%
+  Company size (Egypt):  Medium=-7.8%, Large=+2.0%, Startup=+9.9%
+  Company size (Kaggle): Medium=+1.2%, Large=+12.3%, Startup=-6.6%
+  Egypt combinations of location / arrangement / size (each always appears together):
+    Alexandria / On-site / Medium: 24 rows
+    Cairo / Hybrid / Large: 24 rows
+    Cairo / On-site / Medium: 24 rows
+    Giza / Hybrid / Large: 24 rows
+    Remote / Remote / Startup: 24 rows
+
+[6] Years of experience
+  Egypt has only these values: [1.5, 3.5, 6.5]
+  Kaggle range: 0-15 years
+  Correlation years vs salary: Egypt=0.84 | Kaggle=0.78
+  Kaggle years per level:
+                  min  median   max
+experience_level                   
+Junior            0.0     1.0   1.0
+Mid               2.0     3.0   4.0
+Senior            5.0    10.0  15.0

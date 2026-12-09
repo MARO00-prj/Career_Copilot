@@ -1,0 +1,21 @@
+flowchart LR
+  U[User browser] --> AMP[AWS Amplify<br/>React + Vite site]
+  U -- sign in --> COG[Amazon Cognito<br/>User Pool]
+  AMP -- HTTPS + JWT --> APIGW[API Gateway<br/>HTTP API + JWT authorizer]
+  APIGW --> L1[Lambda<br/>upload-cv]
+  APIGW --> L2[Lambda<br/>analyze]
+  APIGW --> L3[Lambda<br/>results]
+  APIGW --> L4[Lambda<br/>delete-user-data]
+  APIGW --> L5[Lambda<br/>genai copilot]
+  L1 --> S3[(S3 bucket<br/>CVs, private)]
+  L1 --> TX[Amazon Textract<br/>OCR for scans]
+  L2 --> SM1[SageMaker serverless<br/>CV Parser]
+  L2 --> SM2[SageMaker serverless<br/>Salary Predictor]
+  L2 --> DDB[(DynamoDB<br/>UserResults)]
+  L3 --> DDB
+  L4 --> DDB
+  L4 --> S3
+  L5 --> BR[Amazon Bedrock<br/>Nova Lite + Guardrails]
+  L5 --> KB[Bedrock Knowledge Base<br/>RAG on S3 Vectors]
+  CW[CloudWatch alarms + dashboard<br/>weekly PSI drift Lambda] -.-> L2
+  CW -.-> SM2

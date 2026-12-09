@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Career Copilot design tokens — match the Figma design system */
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --color-brand-50: #eef2ff;
+  --color-brand-100: #e0e7ff;
+  --color-brand-200: #c7d2fe;
+  --color-brand-300: #a5b4fc;
+  --color-brand-400: #818cf8;
+  --color-brand-500: #6366f1;
+  --color-brand-600: #4f46e5;
+  --color-brand-700: #4338ca;
+  --color-brand-800: #3730a3;
+  --color-brand-900: #312e81;
+
+  --color-ink: #0f172a;
+  --color-night: #0b1026;
+  --color-night-2: #151b3b;
+
+  /* canvas + borders from the design */
+  --color-slate-50: #f6f7fb;
+  --color-slate-100: #f1f3f8;
+  --color-slate-200: #e7eaf1;
+  --color-slate-300: #d2d8e4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background: var(--color-slate-50);
+    color: var(--color-ink);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #4f46e5;
+    outline-offset: 2px;
+  }
+}
+
+@theme {
+  --color-surface: #ffffff;
+}
+
+/* Dark appearance (Settings → Appearance). Re-maps the tokens the UI is built on. */
+.dark {
+  color-scheme: dark;
+  --color-surface: #151b3b;
+  --color-slate-50: #0b1026;
+  --color-slate-100: #1c2349;
+  --color-slate-200: #27305a;
+  --color-slate-300: #36406e;
+  --color-slate-400: #8a93b8;
+  --color-slate-500: #a3abcb;
+  --color-slate-600: #c0c6e0;
+  --color-slate-700: #d5daee;
+  --color-slate-800: #e4e7f5;
+  --color-slate-900: #eef1fb;
+  --color-ink: #eef1fb;
+  --color-brand-50: #232a5c;
+  --color-brand-100: #2c3470;
+}
+.dark body { background: var(--color-slate-50); }
+
+@keyframes cc-rise { from { opacity: 0; transform: translateY(8px); } }
+.cc-rise { animation: cc-rise 420ms ease-out both; }

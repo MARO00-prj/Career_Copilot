@@ -1,0 +1,33 @@
+sequenceDiagram
+  autonumber
+  actor U as User
+  participant W as React app
+  participant C as Cognito
+  participant A as API Gateway
+  participant UL as Lambda upload-cv
+  participant AN as Lambda analyze
+  participant CP as SageMaker CV Parser
+  participant SP as SageMaker Salary
+  participant D as DynamoDB
+  U->>W: Sign in
+  W->>C: InitiateAuth (USER_PASSWORD_AUTH)
+  C-->>W: ID + access tokens
+  U->>W: Choose CV file
+  W->>A: POST /upload-cv (base64, Bearer JWT)
+  A->>UL: invoke (JWT verified)
+  UL->>UL: pypdf / python-docx / Textract
+  UL-->>W: cv_id, cv_text
+  U->>W: Job title, level, city, JD
+  W->>A: POST /analyze
+  A->>AN: invoke
+  AN->>CP: invoke_endpoint(cv_text)
+  CP-->>AN: skills, years, level, title
+  AN->>AN: match engine (cosine on skills)
+  par target role and current role
+    AN->>SP: invoke_endpoint(target)
+    AN->>SP: invoke_endpoint(current)
+  end
+  SP-->>AN: salary_min / typical / max
+  AN->>D: put_item (no raw CV text)
+  AN-->>W: report JSON
+  W-->>U: Career report page

@@ -1,0 +1,15 @@
+stateDiagram-v2
+  [*] --> Draft: user opens New analysis
+  Draft --> Uploading: CV selected
+  Uploading --> Parsed: text extracted
+  Uploading --> UploadFailed: bad / empty file
+  UploadFailed --> Draft: try again
+  Parsed --> Analyzing: job details submitted
+  Analyzing --> Saved: report stored in DynamoDB
+  Analyzing --> Failed: endpoint / API error
+  Failed --> Parsed: retry
+  Saved --> Viewed: report opened
+  Viewed --> Viewed: copilot text generated
+  Viewed --> Deleted: user deletes it
+  Saved --> Deleted: delete all data / account
+  Deleted --> [*]

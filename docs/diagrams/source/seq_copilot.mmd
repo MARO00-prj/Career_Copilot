@@ -1,0 +1,18 @@
+sequenceDiagram
+  autonumber
+  actor U as User
+  participant W as React app
+  participant A as API Gateway
+  participant G as Lambda genai
+  participant K as Bedrock Knowledge Base
+  participant B as Bedrock Nova Lite
+  U->>W: Generate interview questions
+  W->>A: POST /copilot/interview (copilot_input, tone, language)
+  A->>G: invoke
+  G->>K: retrieve(query, k=4)
+  K-->>G: guidance chunks
+  G->>B: converse(prompt + chunks, guardrail)
+  B-->>G: JSON text
+  G->>G: parse JSON (retry once if broken)
+  G-->>W: questions[]
+  W-->>U: Interview prep tab
