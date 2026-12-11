@@ -1,4 +1,4 @@
-# Career Copilot
+# Career Copilot  DEPI Final Project
 
 **AI-powered career & salary platform for tech job seekers in Egypt**
 DEPI – Digital Egypt Pioneers Initiative · Round 5 · Track: **AWS Machine Learning** · Team **Applied AI**
