@@ -3,7 +3,7 @@
 **AI-powered career & salary platform for tech job seekers in Egypt**
 DEPI – Digital Egypt Pioneers Initiative · Round 5 · Track: **AWS Machine Learning** · Team **Applied AI**
 
-🌐 Live website: **https://career-copilot.amplify.app/**
+🌐 Live website: **https://career-copilot-website.amplify.app/**
 
 ![Career Copilot infographic](infographic/Career_Copilot_DEPI_Infographic.png)
 
